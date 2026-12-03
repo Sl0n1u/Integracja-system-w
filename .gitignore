@@ -1,19 +1,6 @@
-# Środowisko wirtualne Pythona
 .venv/
-venv/
-
-# Pliki konfiguracyjne z hasłami
 .env
-
-# Pliki tymczasowe Pythona
 __pycache__/
-*.py[cod]
-*$py.class
-.pytest_cache/
-
-# Edytory i system
+*.pyc
 .vscode/
 .idea/
-.DS_Store
-Thumbs.db
-*.log

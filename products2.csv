@@ -1,0 +1,14 @@
+external_id,name,category,price,stock,updated_at
+PRD-001,Chleb pszenno-żytni 500g,Pieczywo,5.79,38,2026-12-01 08:10:00
+PRD-002,Mleko świeże 3.2% 1L,Nabiał,4.49,65,2026-12-01 09:15:00
+PRD-003,Masło ekstra 82% 200g,Nabiał,8.49,42,2026-12-01 10:00:00
+PRD-004,Ser żółty Gouda 300g,Nabiał,-12.50,20,2026-12-01 11:30:00
+PRD-005,Jabłka Ligol 1kg,Owoce i warzywa,4.59,85,2026-12-02 07:20:00
+PRD-006,Pomidory malinowe 1kg,Owoce i warzywa,13.49,25,2026-12-02 08:45:00
+PRD-007,Makaron spaghetti 500g,Produkty sypkie,6.50,110,2026-12-02 12:00:00
+PRD-008,Ryż basmati 1kg,Produkty sypkie,11.49,brak,2026-12-02 14:10:00
+PRD-009,Kawa ziarnista Arabica 1kg,Napoje,69.99,14,2026-12-03 08:00:00
+PRD-010,Sok pomarańczowy 100% 1L,Napoje,7.29,52,2026-12-03 08:30:00
+PRD-011,Oliwa z oliwek Extra Virgin 500ml,Oleje i przyprawy,31.99,19,2026-12-03 09:15:00
+PRD-012,Czekolada gorzka 70% 100g,Słodycze,6.49,60,2026-12-03 09:40:00
+PRD-013,Jogurt naturalny gęsty 400g,Nabiał,3.89,55,2026-12-03 10:00:00
